@@ -1,0 +1,23 @@
+# PHYS512 Project: Simulating the displacement of a surface under tension
+
+By Akash Shah and Cass Lamontagne
+
+A description of the project can be found in the [project abstract](./512_project_abstract_Shah_Lamontagne.pdf).
+
+## Prerequisites
+
+This project was done with Python 3.12 and a virtual environment. You need to install the environment through the steps below or use your favorite Python package manager.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Resources
+
+- [Wikipedia: Föppl-von Kármán equations](https://en.wikipedia.org/wiki/Föppl–von_Kármán_equations)
+- [Wikipedia: Poisson's Ratio](https://en.wikipedia.org/wiki/Poisson%27s_ratio)
+- [Wikipeida: Cauchy Stress Tensor](https://en.wikipedia.org/wiki/Cauchy_stress_tensor)
+- [Geometry and Physics of Wrinkling, E. Cerda and L. Mahadevan, 2003](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.90.074302)
+- [Claude's dumb document](./wrinkling_fvk.pdf)
