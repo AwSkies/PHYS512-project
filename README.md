@@ -19,5 +19,6 @@ pip install -r requirements.txt
 - [Wikipedia: Föppl-von Kármán equations](https://en.wikipedia.org/wiki/Föppl–von_Kármán_equations)
 - [Wikipedia: Poisson's Ratio](https://en.wikipedia.org/wiki/Poisson%27s_ratio)
 - [Wikipeida: Cauchy Stress Tensor](https://en.wikipedia.org/wiki/Cauchy_stress_tensor)
+- [Elasticity and Geometry - From Hair Curls To The Nonlinear Response of Shells](https://www.scribd.com/document/609268870/Elasticity-and-Geometry-From-Hair-Curls-to-the-Nonlinear-Response-of-Shells-PDFDrive#page=8)
 - [Geometry and Physics of Wrinkling, E. Cerda and L. Mahadevan, 2003](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.90.074302)
 - [Claude's dumb document](./wrinkling_fvk.pdf)
