@@ -1,8 +1,9 @@
 # PHYS512 Project: Simulating the displacement of a surface under tension
 
-By Akash Shah and Cass Lamontagne
+*By **Akash Shah** and **Cass Lamontagne***
 
-A description of the project can be found in the [project abstract](./512_project_abstract_Shah_Lamontagne.pdf).
+A simple abstract and detailed paper on the project can be found in the [report](./report.pdf).
+The initial project proposal can be found in the [project abstract](./abstract.pdf).
 
 ## Prerequisites
 
@@ -15,6 +16,9 @@ pip install -r requirements.txt
 ```
 
 ## Resources
+
+These are the links we used to quickly access useful resources during the project.
+Proper references can be found in the [report](./report.pdf).
 
 - [Wikipedia: Föppl-von Kármán equations](https://en.wikipedia.org/wiki/Föppl–von_Kármán_equations)
 - [Wikipedia: Poisson's Ratio](https://en.wikipedia.org/wiki/Poisson%27s_ratio)
