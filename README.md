@@ -21,4 +21,3 @@ pip install -r requirements.txt
 - [Wikipeida: Cauchy Stress Tensor](https://en.wikipedia.org/wiki/Cauchy_stress_tensor)
 - [Elasticity and Geometry - From Hair Curls To The Nonlinear Response of Shells](https://www.scribd.com/document/609268870/Elasticity-and-Geometry-From-Hair-Curls-to-the-Nonlinear-Response-of-Shells-PDFDrive)
 - [Geometry and Physics of Wrinkling, E. Cerda and L. Mahadevan, 2003](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.90.074302)
-- [Claude's dumb document](./wrinkling_fvk.pdf)
